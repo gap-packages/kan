@@ -57,7 +57,7 @@ Once the package is loaded, it is possible to check the installation
 is correct by running a test file of the manual examples with the
 following command. 
 (The test file itself is <F>tst/fulltest.tst</F> or <F>tst/parttest.tst</F>, 
-depending whether or not <Package>KBMag</Package> is available.) 
+depending on whether or not <Package>KBMag</Package> is available.) 
 <Example><![CDATA[
 gap> ReadPackage( "kan", "tst/testall.g" );
 #I  Testing /Applications/gap/my-dev/pkg/kan/tst/fulltest.tst
