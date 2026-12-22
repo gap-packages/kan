@@ -102,7 +102,7 @@
 ## 1.04 (2011-11-21)
 
  * (21/11/11) forgotten why the edited version `kbsemi2.gi` of `kbsemi.gi` 
-              was needed: deleted it, since it no longer seems necesssary. 
+              was needed: deleted it, since it no longer seems necessary. 
 
 ## 1.03 (2011-09-21)
 
